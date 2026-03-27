@@ -14,6 +14,15 @@ As someone that relies heavily on tutorials, once I got the basic structure of t
 
 The favorites sections was done fully by following the tutorial, I just made slight CSS adjustments. The last thing I struggled with was the API crashing after trying to pull too many requests. So I looked up how to place a message when fetching a new quote to acknowledge that it is trying to find a quote instead of a blank screen. I'm very proud of how this came out, in the future I want to add a section to filter all quotes by anime and get quotes just from that anime speficially.
 
+# 🔎 How to view it
+• Clone the repository
+
+• Instal dependencies: "npm install"
+
+• Run development server: "npm run dev"
+
+• Open http://localhost:5173/ in your browser
+
 # Preview
 
 https://github.com/user-attachments/assets/e46a99fe-d642-44c6-850a-fe9d04d775d4
