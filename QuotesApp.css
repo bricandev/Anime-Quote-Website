@@ -1,0 +1,347 @@
+.container {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to right, #f06543, #f5ee9e);
+    display: grid;
+    place-items: center;
+}
+
+.anime-quotes-app {
+    width: 90vmin;
+    aspect-ratio: 3 / 2;
+    background-color: #212226;
+    border-radius: 3rem;
+    padding: 4rem;
+    box-shadow: -2rem 2rem 6rem rgba (0, 0, 0, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+.app-heading {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 5rem;
+    color: #ddd;
+}
+
+.fav-icon {
+    position: absolute;
+    top: 5rem;
+    right: 5rem;
+    font-size: 4rem;
+    background-image: linear-gradient(to left, #931f1d, #fe4a49);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: pointer;
+    text-shadow: -0.3rem 0.5rem 2rem rgba(27, 155, 150, 0.3);
+}
+
+.fav-icon:active {
+    transform: translateY(0.1rem);
+}
+
+.quote {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    overflow: none;
+}
+
+.quote i {
+    font-size: 3rem;
+    color: #ddd;
+}
+
+.quote-text {
+    font-size: clamp(1.6rem, 2cqi, 2.5rem);
+    color: #ddd;
+    line-height: 3rem;
+    text-align: center;
+    letter-spacing: 0.1rem;
+    width: clamp(25rem, 35cqi, 50rem);
+}
+
+.quote-author {
+    font-family: "Playball", cursive;
+    font-size: 2rem;
+    color: #888;
+    text-align: right;
+}
+
+.quote-anime {
+    font-family: "Playball", cursive;
+    font-size: 1.7rem;
+    color: #888;
+    text-align: right;
+}
+
+.right-quote {
+    text-align: right;
+}
+
+.buttons {
+    position: absolute;
+    bottom: 6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    column-gap: 2rem; 
+}
+
+.btn {
+    width: 18rem;
+    height: 4rem;
+    border-radius: 2rem;
+    border: none;
+    font-family: "Averia Libre", sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .1rem;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 3rem 1rem 4rem rgba(0, 0, 0, 0.3);
+    text-shadow: -0.3rem 0.5rem 1rem rgba(0, 0, 0, 3);
+}
+
+.btn:active {
+    transform: translateY(0.2rem);
+}
+
+.btn-new {
+    background-image: linear-gradient(to left, #246eb9, #17bebb);
+}
+
+.btn-fav {
+    background-image: linear-gradient(to left, #4cb944, #2dd881);
+}
+
+.circles div {
+    position: absolute;
+    border-radius: 50%;
+    aspect-ratio: 1;
+}
+
+.circle-1 {
+    width: clamp(5rem, 10cqi, 16rem);
+    background-image: linear-gradient(to top, #f06543, #f5ee9e);
+    top: -6cqi;
+    left: 50%;
+}
+
+.circle-2 {
+    width: clamp(2rem, 4cqi, 6rem);
+    background-image: linear-gradient(to top, #f06543, #f5ee9e);
+    bottom: 15rem;
+    left: 7rem;
+}
+
+.circle-3 {
+    width: clamp(5rem, 10cqi, 16rem);
+    background-image: linear-gradient(to right, #d4f4dd, #f5ee9e);
+    top: 50%;
+    right: -5cqi;
+}
+
+.circle-4 {
+    width: clamp(1rem, 1cqi, 2rem);
+    background-image: linear-gradient(to left, #4b1d3f, #6e2594);
+    top: 30%;
+}
+
+.favorites {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right, #931f1d, #fe4a49);
+    padding: 3rem 7rem 3rem 3rem;
+    overflow-y: auto;
+
+}
+
+.favorites::-webkit-scrollbar {
+    width: 0.8rem;
+}
+
+.favorites::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.favorites::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 0.4rem;
+}
+
+.favorites::-webkit-scrollbar-thum:hover {
+    background: #555;
+}
+
+.fav-quote {
+    display: flex;
+    column-gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-close {
+    position: absolute;
+    top: 3rem;
+    right: 2rem;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-close i {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.fav-quote-delete {
+    font-size: 2.5rem;
+    color: #f06b5f;
+    cursor: pointer;
+}
+
+.fav-quote-text {
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.fav-quote-character {
+    padding-top: 0.5rem;
+    font-family: "Playball", cursive;
+    text-align: right;
+    color: #ddd;
+}
+
+.fav-quote-anime {
+    font-family: "Playball", cursive;
+    text-align: right;
+    color: #ddd;
+}
+
+@media (max-width: 850px) {
+    .quotes-app {
+        width: 75vmin;
+        aspect-ratio: 2/3;
+    }
+}
+
+@media (max-width: 550px) {
+    .quotes-app {
+        aspect-ratio: 1/2;
+    }
+
+    .buttons {
+        
+        row-gap: 2rem;
+
+    }
+}
+
+@media (max-width: 768px) {
+    .quote i {
+        font-size: 2rem;
+    }
+
+    .quote-text {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+    .quote-anime {
+        font-size: 1.5rem;
+    }
+
+    .quote-author {
+        font-size: 1.7rem;
+    }
+    
+}
+
+@media (max-width: 425px) {
+    .app-heading {
+        font-size: 3rem;
+    }
+
+    .quote-text {
+        font-size: 1.2rem;
+    }
+
+    .buttons {
+      bottom: 3rem;
+    }
+
+    .quote-anime {
+        font-size: 1.1rem;
+    }
+
+    .quote-author {
+        font-size: 1.3rem;
+    }
+
+    .quote i {
+        font-size: 1.5rem;
+    }
+
+    .fav-icon {
+        top: 3rem;
+        right: 3rem;
+    }
+
+    .app-heading {
+        top: 3rem;
+        left: 3rem;
+    }
+
+    
+}
+
+    @media (max-width: 320px) {
+        .btn {
+            width: 10rem;
+            height: 5rem;
+        }
+
+        .app-heading {
+            font-size: 2rem;
+        }
+
+        .quote-text {
+            font-size: 1.5rem;
+        }
+
+        .quote-anime {
+            font-size: 1.3rem;
+        }
+
+        .circle-2 {
+            bottom: 3rem;
+            left: 2rem;
+        }
+
+        .quote {
+            font-size: 50px;
+        }
+    }
+
+    @media (max-width: 430px) {
+        .app-heading {
+            font-size: 3rem;
+        }
+
+        .right-quote {
+            position: fixed;
+            top: -5%;
+            right: -10%;
+        }
+
+        .quote-anime {
+            bottom: 6rem;
+        }
+    }
